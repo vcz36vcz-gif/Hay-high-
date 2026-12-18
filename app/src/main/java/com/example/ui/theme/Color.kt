@@ -1,0 +1,45 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Theme 1: Dark Hardware Studio (Default)
+val StudioBackground = Color(0xFF0B0F17)
+val StudioSurface = Color(0xFF141A24)
+val StudioSurfaceVariant = Color(0xFF1C2433)
+val StudioPrimary = Color(0xFF22D3EE)
+val StudioOnPrimary = Color(0xFF042229)
+val StudioSecondary = Color(0xFFF59E0B)
+val StudioOnSecondary = Color(0xFF2B1900)
+val StudioTertiary = Color(0xFF10B981)
+val StudioOnSurface = Color(0xFFE6EDF7)
+val StudioOnSurfaceVariant = Color(0xFF94A3B8)
+val StudioOutline = Color(0xFF273244)
+val StudioError = Color(0xFFEF4444)
+
+// Theme 2: Daylight Workstation
+val DaylightBackground = Color(0xFFF4F6FA)
+val DaylightSurface = Color(0xFFFFFFFF)
+val DaylightSurfaceVariant = Color(0xFFE9EEF6)
+val DaylightPrimary = Color(0xFF2563EB)
+val DaylightOnPrimary = Color(0xFFFFFFFF)
+val DaylightSecondary = Color(0xFFEA580C)
+val DaylightOnSecondary = Color(0xFFFFFFFF)
+val DaylightTertiary = Color(0xFF059669)
+val DaylightOnSurface = Color(0xFF0F172A)
+val DaylightOnSurfaceVariant = Color(0xFF475569)
+val DaylightOutline = Color(0xFFCBD5E1)
+val DaylightError = Color(0xFFDC2626)
+
+// Theme 3: High-Contrast Terminal Console
+val TerminalBackground = Color(0xFF000000)
+val TerminalSurface = Color(0xFF070B08)
+val TerminalSurfaceVariant = Color(0xFF0D1610)
+val TerminalPrimary = Color(0xFF00FF66)
+val TerminalOnPrimary = Color(0xFF00240E)
+val TerminalSecondary = Color(0xFFFFB000)
+val TerminalOnSecondary = Color(0xFF261800)
+val TerminalTertiary = Color(0xFF38BDF8)
+val TerminalOnSurface = Color(0xFFE6FFE6)
+val TerminalOnSurfaceVariant = Color(0xFF8CD9A3)
+val TerminalOutline = Color(0xFF1E5E35)
+val TerminalError = Color(0xFFFF4D4D)

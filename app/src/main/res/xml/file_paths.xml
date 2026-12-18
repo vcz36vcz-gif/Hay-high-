@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="exported_logs" path="exports/" />
+    <files-path name="generated_images" path="images/" />
+    <files-path name="ide_bundles" path="ide_exports/" />
+    <cache-path name="temp_exports" path="/" />
+</paths>
